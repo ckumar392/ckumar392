@@ -1,47 +1,15 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=WELCOME+TO+MY+GITHUB+PROFILE;Feel+Free+To+Connect+☺️)](https://git.io/typing-svg)
+<h2 align="center">Chandan Kumar</h2>
+<p align="center"><samp>backend engineer / distributed systems / developer tooling</samp></p>
+<p align="center"><samp><a href="https://linkedin.com/in/c02kr">linkedin</a> / <a href="https://github.com/ckumar392?tab=repositories">projects</a></samp></p>
 
-## Hey Folks! I'm Chandan   <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40" height="35">
+<br>
 
-### About Me    ☺️
+I build backend systems in Go, the kind that sit underneath everything else and aren't allowed to go down: high-throughput gRPC services, event pipelines on Kafka, Postgres, and a lot of Kubernetes. Currently at [Infoblox](https://www.infoblox.com).
 
-I'm Chandan, a passionate **developer** and **undergraduate student** at MS Ramaiah Institute of Technology, Bangalore.  
-🚀 Currently, I'm contributing as a **Software Engineer Intern** at **Infoblox**.  
-💡 I thrive on solving complex problems, contributing to **Open Source**, and innovating with technology.  
+Outside the day job I build developer tooling, and lately autonomous AI agents that can read a large codebase, plan a change and ship it end to end.
 
-### Technical Skills  :computer:  
-![C++](https://img.shields.io/badge/-C%2B%2B-blue?style=flat-square&logo=cplusplus) 
-![Go](https://img.shields.io/badge/-Go-blue?style=flat-square&logo=go) 
-![Python](https://img.shields.io/badge/-Python-yellow?style=flat-square&logo=python) 
-![Swift](https://img.shields.io/badge/-Swift-orange?style=flat-square&logo=swift) 
-![iOS Development](https://img.shields.io/badge/-iOS-black?style=flat-square&logo=apple)
+#### Things I've built
 
-### My Interests✍
-
-I'm deeply passionate about Software Development, iOS Application Development, Competitive Programming, and making meaningful contributions to the Open Source community.
-
-### Hey Visitor 👋 
-  <img  src="https://visitor-badge.laobi.icu/badge?page_id=ckumar3-infoblox.ckumar3-infoblox" width="150" height="50" align="center" >
-
-### If you don't find me with my computer, I'll most likely be:
-1. Playing with cats 😽
-2. Grooving to music beats 🎵
-   
-### ⚡ My GitHub Stats
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ckumar392&show_icons=true&hide_border=true&theme=radical" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=ckumar392&hide_border=true&theme=radical" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=ckumar392&show_icons=true&locale=en&layout=compact&hide_border=true&theme=radical" />
-</p>
-
-<!-- Custom Section: More Awesomeness -->
-### 🌟 Highlighted Projects  
-- [**Project-Learn-to-Program**](link-to-project):
-- [**iOS App Name**](link-to-project)
-
-### 📬 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/c02kr)  
-[![GitHub](https://img.shields.io/badge/-GitHub-gray?style=flat-square&logo=github)](https://github.com/ckumar392)  
-[![Twitter](https://img.shields.io/badge/-Twitter-blue?style=flat-square&logo=twitter)](https://twitter.com/yourhandle)  
-
-### Epilogue
-[![Typing SVG](http://readme-typing-svg.herokuapp.com?font=&color=D18EF7&width=402&lines=STILL+WORKING+ON+THIS+!!)](https://git.io/typing-svg)
+- **[zonegit](https://github.com/ckumar392/zonegit)**: Git-style version control for DNS zones.
+- **[vaultline](https://github.com/ckumar392/vaultline)**: an event-driven finance platform built from Go microservices, gRPC and Kafka.
+- A few small CLIs, shipped through my own [Homebrew tap](https://github.com/ckumar392/homebrew-tap).
